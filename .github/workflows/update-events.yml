@@ -12,8 +12,8 @@ jobs:
 
     steps:
     - name: Check out repo
-      uses: actions/checkout@v2
-    - uses: actions/setup-go@v2
+      uses: actions/checkout@v7
+    - uses: actions/setup-go@v7
     - name: Fetch events
       run: go run main.go
     - name: Commit and push
